@@ -4,7 +4,7 @@ from openai import OpenAI
 
 openai_api_key = Path(os.environ["OPENAI_API_KEY_FILE"]).read_text().strip()
 
-client = OpenAI(apiKey=openai_api_key)
+client = OpenAI(api_key=openai_api_key)
 
 response = client.responses.create(
     model="gpt-6-luna",
