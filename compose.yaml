@@ -1,0 +1,12 @@
+services:
+  chatgpt:
+    image: python:latest
+    build: .
+    environment:
+      - OPENAI_API_KEY_FILE=/run/secrets/CHATGPT-API-KEY
+    secrets:
+      - CHATGPT-API-KEY
+
+secrets:
+  CHATGPT-API-KEY:
+    file: ./secrets/ChatGPT_API_Key.txt
